@@ -1,0 +1,65 @@
+export const palette = {
+  ink: '#1f1a16',
+  inkSoft: '#5d5146',
+  paper: '#f8f2ea',
+  paperDeep: '#efe3d3',
+  surface: '#fffaf5',
+  surfaceMuted: '#f3e7d8',
+  border: '#dcc8b1',
+  accent: '#cf5a44',
+  accentSoft: '#f1b58d',
+  sage: '#2d6a5c',
+  sageSoft: '#d8ece6',
+  gold: '#c78d34',
+  danger: '#b44933',
+  success: '#2f705a',
+  warning: '#996518',
+  white: '#ffffff',
+  shadow: 'rgba(56, 34, 16, 0.12)',
+  shadowStrong: 'rgba(56, 34, 16, 0.22)',
+};
+
+export const theme = {
+  colors: {
+    background: palette.paper,
+    backgroundAlt: palette.paperDeep,
+    card: palette.surface,
+    cardMuted: palette.surfaceMuted,
+    border: palette.border,
+    text: palette.ink,
+    textMuted: palette.inkSoft,
+    primary: palette.accent,
+    primarySoft: palette.accentSoft,
+    secondary: palette.sage,
+    secondarySoft: palette.sageSoft,
+    success: palette.success,
+    warning: palette.warning,
+    danger: palette.danger,
+    white: palette.white,
+  },
+  spacing: {
+    xs: 6,
+    sm: 10,
+    md: 16,
+    lg: 20,
+    xl: 28,
+    xxl: 36,
+  },
+  radius: {
+    sm: 12,
+    md: 18,
+    lg: 26,
+    pill: 999,
+  },
+  shadows: {
+    card: {
+      shadowColor: palette.shadowStrong,
+      shadowOffset: { width: 0, height: 12 },
+      shadowOpacity: 1,
+      shadowRadius: 24,
+      elevation: 4,
+    },
+  },
+};
+
+export const deckPalette = ['#cf5a44', '#2d6a5c', '#7c5c96', '#c78d34', '#356e93', '#be6f7f'];
